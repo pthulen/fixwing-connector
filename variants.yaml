@@ -1,0 +1,7 @@
+# Named variants. Each key overrides a field of design/params.py:Params;
+# anything left out keeps the default there. Units: mm.
+# scripts/export.py builds every variant listed here.
+
+# 9.54 mm square dowel, 19.5 mm thick wing (the defaults in params.py).
+# Print 2 of each part: one pair per wing; the same parts fit left and right.
+standard: {}
